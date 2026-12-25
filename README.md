@@ -1,4 +1,8 @@
-# Hypha
+# Zenith Matrix Experiment
+
+> **Deprecated experiment.** This is the original Hypha app: a Matrix chat client for Mac, iPhone, and iPad, built mainly for internal testing. It is no longer developed or supported.
+>
+> The name Hypha now belongs to a new, separate app. The rest of this page describes the experiment as it was.
 
 `SPDX-License-Identifier: AGPL-3.0-or-later`
 
